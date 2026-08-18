@@ -1,0 +1,206 @@
+/* Nova Bank ATM System - Responsive Stylesheet */
+
+@media (max-width: 1024px) {
+  #dashboard-app {
+    grid-template-columns: 200px 1fr 280px;
+  }
+}
+
+@media (max-width: 900px) {
+  #dashboard-app {
+    grid-template-rows: 64px 1fr;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "main";
+    height: 100vh;
+  }
+
+  .menu-toggle-btn {
+    display: flex !important;
+  }
+
+  .dashboard-sidebar {
+    position: fixed;
+    top: 64px;
+    left: -260px;
+    width: 250px;
+    height: calc(100vh - 64px);
+    z-index: 90;
+    transition: left 0.3s ease;
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.5);
+  }
+
+  .dashboard-sidebar.open {
+    left: 0;
+  }
+
+  .dashboard-right-panel {
+    display: none; /* Accessible via tabs or embedded section on smaller screens */
+  }
+
+  .dashboard-main {
+    padding: 1rem;
+  }
+
+  .quick-actions-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .atm-screen {
+    padding: 1.5rem 0.75rem 2.5rem 0.75rem;
+  }
+
+  .card-screen-container {
+    width: 100%;
+  }
+
+  .bank-brand-lg {
+    margin-bottom: 0.5rem;
+  }
+
+  .bank-brand-lg svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .bank-brand-lg h1 {
+    font-size: 1.4rem;
+  }
+
+  .card-bezel-box {
+    padding: 1.25rem 0.75rem;
+    margin: 0.75rem 0;
+  }
+
+  .card-slot {
+    width: 180px;
+    margin-bottom: 1.25rem;
+  }
+
+  .debit-card-visual {
+    width: 230px;
+    height: 140px;
+    padding: 0.85rem;
+  }
+
+  .quick-actions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .balance-amount {
+    font-size: 1.75rem;
+  }
+
+  .keypad-btn {
+    height: 48px;
+    font-size: 1.15rem;
+  }
+
+  .preset-amounts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .modal-content {
+    padding: 1.25rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .debit-card-visual {
+    width: 200px;
+    height: 125px;
+    padding: 0.75rem;
+  }
+
+  .card-num-preview {
+    font-size: 0.85rem;
+  }
+
+  .card-slot {
+    width: 150px;
+  }
+}
+
+/* Admin Panel Responsiveness */
+@media (max-width: 1200px) {
+  .admin-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .admin-grid-main {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 900px) {
+  .admin-sidebar {
+    position: fixed;
+    top: 64px;
+    left: -260px;
+    width: 250px;
+    height: calc(100dvh - 64px);
+    z-index: 110;
+    transition: left 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 10px 0 30px rgba(0, 0, 0, 0.5);
+  }
+
+  .admin-sidebar.open {
+    left: 0;
+  }
+
+  .admin-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .admin-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-search-wrapper {
+    display: none;
+  }
+
+  .hidden-mobile {
+    display: none !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-entry-btn-top {
+    top: 1rem;
+    right: 1rem;
+    padding: 0.35rem 0.7rem;
+    font-size: 0.75rem;
+  }
+
+  .admin-grid-4, .admin-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-header {
+    padding: 0 0.85rem;
+  }
+
+  .admin-main {
+    padding: 1rem 0.75rem;
+  }
+
+  .admin-filter-bar .form-control {
+    min-width: 100%;
+  }
+
+  .admin-hero-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .admin-drawer {
+    width: 100vw;
+    max-width: 100vw;
+  }
+}
+
